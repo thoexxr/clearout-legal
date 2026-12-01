@@ -3,79 +3,80 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>ClearOut · 隐私政策与支持 / Privacy &amp; Support</title>
+<title>ClearOut · 支持与隐私 / Support &amp; Privacy</title>
+<meta name="description" content="ClearOut 离线冰箱 App 的官方支持与隐私页面：240 道菜谱、每周清空计划、全部数据留在本机。" />
 <style>
-  :root { --ink:#1b1b1f; --muted:#5b6470; --line:#e6e2da; --cream:#fbf7ee; --orange:#e0611f; }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--cream); color:var(--ink); font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Segoe UI",system-ui,sans-serif; line-height:1.75; }
-  main { max-width:760px; margin:0 auto; padding:56px 24px 80px; }
-  .badge { display:inline-block; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--orange); border:1px solid var(--orange); border-radius:999px; padding:3px 12px; }
-  h1 { font-size:32px; line-height:1.3; margin:18px 0 6px; }
-  .sub { color:var(--muted); margin:0 0 34px; }
-  h2 { font-size:20px; margin:36px 0 10px; padding-top:18px; border-top:1px solid var(--line); }
-  h3 { font-size:16px; margin:22px 0 6px; color:var(--orange); }
-  p, li { font-size:15.5px; }
-  ul { padding-left:22px; }
-  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin:14px 0; }
+  :root { --ink:#1b1b1f; --muted:#5b6470; --line:#e6e2da; --cream:#fbf7ee; --orange:#e0611f; --card:#fff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(120% 90% at 50% -10%, #fff6e6 0%, var(--cream) 46%, #f6f1e4 100%); color:var(--ink);
+         font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Segoe UI",system-ui,sans-serif; line-height:1.7; }
+  .wrap { max-width:880px; margin:0 auto; padding:72px 24px 64px; }
+  .badge { display:inline-block; font-size:12.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--orange);
+           border:1px solid rgba(224,97,31,.45); background:rgba(224,97,31,.06); border-radius:999px; padding:4px 14px; }
+  h1 { font-size:44px; line-height:1.18; letter-spacing:-.01em; margin:20px 0 10px; }
+  h1 .en { display:block; font-size:19px; font-weight:500; color:var(--muted); margin-top:10px; letter-spacing:0; }
+  .lede { font-size:16.5px; color:#3d434c; max-width:640px; margin:0 0 8px; }
+  .lede.en { color:var(--muted); font-size:14.5px; margin-bottom:30px; }
+  .row { display:flex; flex-wrap:wrap; gap:12px; margin:26px 0 46px; }
+  .btn { display:inline-flex; align-items:center; gap:9px; text-decoration:none; font-weight:600; font-size:15.5px;
+         padding:13px 22px; border-radius:999px; transition:transform .15s ease, box-shadow .15s ease; }
+  .btn:hover { transform:translateY(-1px); }
+  .btn.primary { background:var(--orange); color:#fff; box-shadow:0 8px 22px rgba(224,97,31,.24); }
+  .btn.ghost { background:var(--card); color:var(--ink); border:1px solid var(--line); }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px 20px 18px; }
+  .card h3 { margin:0 0 6px; font-size:16px; }
+  .card p { margin:0; font-size:13.5px; color:var(--muted); }
+  .dot { width:26px; height:26px; border-radius:9px; display:flex; align-items:center; justify-content:center;
+         background:rgba(224,97,31,.1); color:var(--orange); font-size:15px; margin-bottom:12px; }
+  .mail-block { margin-top:40px; padding-top:26px; border-top:1px solid var(--line); font-size:14px; color:var(--muted); }
   .mail { color:var(--orange); font-weight:600; text-decoration:none; }
-  footer { margin-top:44px; font-size:13px; color:var(--muted); }
+  footer { margin-top:38px; font-size:12.5px; color:#8b929c; }
+  @media (max-width:720px) {
+    .wrap { padding:52px 20px 48px; }
+    h1 { font-size:32px; }
+    .grid { grid-template-columns:1fr; }
+  }
 </style>
 </head>
 <body>
-<main>
-  <span class="badge">ClearOut</span>
-  <h1>隐私政策与支持<br><span style="font-size:22px;color:#5b6470">Privacy Policy &amp; Support</span></h1>
-  <p class="sub">最后更新 / Last updated: 2026-12-01</p>
+<div class="wrap">
+  <span class="badge">ClearOut · Support &amp; Privacy</span>
+  <h1>先清空冰箱，<br>再去买菜。
+    <span class="en">Clear out the fridge first, then shop.</span>
+  </h1>
+  <p class="lede">ClearOut 是一款完全离线的冰箱管家：拍一张冰箱内部照片，识别现有食材，再给你 240 道「用手头这些东西就能做」的菜谱和每周清空计划。</p>
+  <p class="lede en">A fully offline fridge manager: one photo of your fridge, a list of what you already have, 240 recipes you can cook right now, and a weekly plan that actually empties the fridge.</p>
 
-  <div class="card">
-    <strong>一句话总结：ClearOut 不收集任何个人数据。</strong><br>
-    <span style="color:#5b6470">Short version: ClearOut collects nothing. Everything you enter stays on your device.</span>
+  <div class="row">
+    <a class="btn primary" href="privacy.html">隐私政策 · Privacy Policy</a>
+    <a class="btn ghost" href="support.html">技术支持 · Support</a>
   </div>
 
-  <h2>中文</h2>
-  <h3>我们收集什么</h3>
-  <p>不收集。App 没有账号系统、没有登录、没有服务器，我们不会上传、分析或出售任何信息。</p>
-  <h3>数据存在哪里</h3>
-  <ul>
-    <li>冰箱清单、菜谱进度、每周计划、烹饪记录、自定义菜谱与照片：全部保存在你设备的本地沙盒内，仅本 App 可读。</li>
-    <li>24 小时免费试用是否已用过：只写入系统钥匙串（Keychain）的一个时间戳，用来防止卸载重装重置试用；不上传。</li>
-    <li>买断状态：由 Apple StoreKit 在设备本地校验，我们拿不到你的 Apple ID 或支付信息。</li>
-  </ul>
-  <h3>相机与照片</h3>
-  <p>只有当你主动为「我的成品」拍照时才会调用相机或相册，图片只写入 App 自己的目录，不会联网、不会离开设备。你可以随时在系统设置里撤销权限，App 仍可正常使用其他功能。</p>
-  <h3>内购</h3>
-  <p>ClearOut 采用一次性买断（$2.99，非订阅、不自动续费），由 App Store 完成交易。退款与账单问题请通过 Apple 处理。</p>
-  <h3>儿童</h3>
-  <p>App 不面向 13 岁以下儿童收集任何信息，也不含广告或第三方追踪 SDK。</p>
-  <h3>做法反馈邮件</h3>
-  <p>反馈按钮会打开你设备上的邮件 App，收件人为开发者邮箱，内容由你确认后自行发送。只有你点发送，邮件才会离开设备。</p>
+  <div class="grid">
+    <div class="card">
+      <div class="dot">◎</div>
+      <h3>零上传</h3>
+      <p>没有账号、没有服务器。冰箱清单、菜谱进度、成品照片全部只存在你的手机上。</p>
+    </div>
+    <div class="card">
+      <div class="dot">◍</div>
+      <h3>240 道家常菜</h3>
+      <p>每一步都写了火候和时长，中英双语，按你冰箱里现有的食材排序。</p>
+    </div>
+    <div class="card">
+      <div class="dot">◇</div>
+      <h3>一次买断</h3>
+      <p>US$2.99 永久解锁，无订阅、不自动续费，先免费试用 24 小时。</p>
+    </div>
+  </div>
 
-  <h2>English</h2>
-  <h3>What we collect</h3>
-  <p>Nothing. There is no account, no sign-in, no server. We never upload, analyse or sell your information.</p>
-  <h3>Where your data lives</h3>
-  <ul>
-    <li>Fridge list, recipe progress, weekly plan, cook log, custom recipes and photos stay in the app's local sandbox on your device.</li>
-    <li>Whether the 24-hour free trial has been used is a single timestamp in the system Keychain, so reinstalling does not reset it. It is never uploaded.</li>
-    <li>Purchase entitlement is verified on-device by Apple StoreKit. We never see your Apple ID or payment details.</li>
-  </ul>
-  <h3>Camera and photos</h3>
-  <p>The camera or photo library is used only when you choose to photograph a finished dish. Images are written to the app's own folder, never uploaded. You can revoke the permission in Settings at any time; the rest of the app keeps working.</p>
-  <h3>In-app purchase</h3>
-  <p>ClearOut is a one-time purchase ($2.99, not a subscription, no auto-renewal) handled by the App Store. For refunds and billing, contact Apple.</p>
-  <h3>Children</h3>
-  <p>The app does not collect information from children under 13 and contains no ads or third-party tracking SDKs.</p>
-  <h3>Recipe feedback email</h3>
-  <p>The feedback button opens your device's mail app with the developer address prefilled. The message leaves your device only when you tap Send.</p>
+  <div class="mail-block">
+    遇到问题、菜谱做法有误、想要新功能，直接写信：<a class="mail" href="mailto:1132387609@qq.com">1132387609@qq.com</a><br>
+    Questions, wrong cooking steps or feature requests — write to us, we usually reply within two business days.
+  </div>
 
-  <h2>支持 / Support</h2>
-  <p>遇到问题、菜谱做法有误、想要新功能，直接写信给我们，通常 2 个工作日内回复。<br>
-  Questions, wrong cooking steps or feature requests — write to us, we usually reply within two business days.</p>
-  <p><a class="mail" href="mailto:1132387609@qq.com">1132387609@qq.com</a></p>
-  <p style="color:#5b6470">App 内每个菜谱详情页底部都有「做法反馈」按钮，可一键带上菜名、配料和全部步骤发邮件，最省事。<br>
-  Every recipe page has a Feedback button that attaches the dish name, ingredients and full steps for you.</p>
-
-  <footer>ClearOut · com.theo.clearout · © 2026 Theo Xu</footer>
-</main>
+  <footer>© 2026 ClearOut · 本页为 App Store 官方支持与隐私入口 / Official support &amp; privacy page for the ClearOut iOS app.</footer>
+</div>
 </body>
 </html>
